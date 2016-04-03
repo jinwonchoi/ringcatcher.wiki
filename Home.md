@@ -7,14 +7,14 @@ API를 기술함
 
 ### 1 앱으로 가입
  등록정보 폰번호 
- path: /json/register
- {
-   "user_id":"3453245234"    <== timestamp로 아이디를 생성
-   ,"user_num":"01044445555"
-   ,"user_email":"jinnonspot@gmail.com"
-   ,"recom_id":""
-   ,"overwrite":"true|false" (default : false)
- }   
+>  path: /json/register
+>  {
+>    "user_id":"3453245234"    <== timestamp로 아이디를 생성
+>    ,"user_num":"01044445555"
+>    ,"user_email":"jinnonspot@gmail.com"
+>    ,"recom_id":""
+>    ,"overwrite":"true|false" (default : false)
+>  }   
 	  return OK
 	  {"resultCode":"0001"
 	  ,"regId":"23413241234123"
