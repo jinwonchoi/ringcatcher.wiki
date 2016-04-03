@@ -6,28 +6,36 @@ API를 기술함
 
 
 ### 1 앱으로 가입
-등록정보 폰번호
-path: /json/register
-{ "user_id":"3453245234" <== timestamp로 아이디를 생성 
-,"user_num":"01044445555" 
-,"user_email":"jinnonspot@gmail.com" 
-,"recom_id":"" 
-,"overwrite":"true|false" (default : false) }
+	등록정보 폰번호
+	path: /json/register
+	{ "user_id":"3453245234" <== timestamp로 아이디를 생성 
+	,"user_num":"01044445555" 
+	,"user_email":"jinnonspot@gmail.com" 
+	,"recom_id":"" 
+	,"overwrite":"true|false" (default : false) }
 
-return OK 
-{"resultCode":"0001" 
-,"regId":"23413241234123" 
-,"resultMsg":"SUCCESS"} 
+	return OK 
+	{"resultCode":"0001" 
+	,"regId":"23413241234123" 
+	,"resultMsg":"SUCCESS"} 
 
-return already registered 
-{"resultCode":"1002" 
-,"regId":"23413241234123" 
-,"resultMsg":"Already registered"}
- 
-return error 
-{"resultCode":"4001" 
-,"regId":"" 
-,"resultMsg":"Unknown Error"}
+	return already registered 
+	{"resultCode":"1002" 
+	,"regId":"23413241234123" 
+	,"resultMsg":"Already registered"}
+	 
+	return error 
+	{"resultCode":"4001" 
+	,"regId":"" 
+	,"resultMsg":"Unknown Error"}
+
+		** 체크사항>
+	  - 추천자 있는지 확인--> 없으면 에러. 추천자 없이 등록하도록 유도
+	  - 기등록여부 --> 기존 정보 유지할건지 물음. 기존 정보유지는 email인증 후.
+	  - 등록정보 다운로드
+		 -기존 정보 재 다운로드
+		 -대기 정보 다운로드
+
 
     ** 체크사항>
   - 추천자 있는지 확인--> 없으면 에러. 추천자 없이 등록하도록 유도
