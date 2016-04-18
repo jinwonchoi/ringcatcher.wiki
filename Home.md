@@ -116,14 +116,30 @@ Welcome to the ringcatcher wiki!
 	, "userNum":"01042047792"}
 	응답메시지
 	* 정상등록: RES-C01
-	{"updateMap":{"01066663333":"\/home\/jinnon\/file_repo\/\/20160402\/01066663333_010444448888.jpg"}
-	,"resultCode":"0001","resultMsg":"Sucess"}
+	 {"resultCode":"0001"
+	,"CALLING_NUM":"callingNum"
+	,"FILE_PATH":"filePath"
+	,"resultMsg":"Sucess"
+	,"updateList":["{"filePath":"/ringmedia/20160413/01055557777_010444448888.jpg"
+	,"callingNum":"01055557777"}"]}
 	* 유저 등록정보 없음: RES-C02 
-	{"updateMap":{},"resultCode":"4003","resultMsg":"Invalid User Error"}
+	 {"resultCode":"4003"
+	,"CALLING_NUM":"callingNum"
+	,"FILE_PATH":"filePath"
+	,"resultMsg":"Invalid User Error"
+	,"updateList":[]}
 	* 음원 등록정보 없음: RES-C03 
-	{"updateMap":{},"resultCode":"1005","resultMsg":"No Ring Update"}
+	 {"resultCode":"1005"
+	,"CALLING_NUM":"callingNum"
+	,"FILE_PATH":"filePath"
+	,"resultMsg":"No Ring Update"
+	,"updateList":[]}
 	* 오류 발생: RES-C11   --> 재시도
-	{"updateMap":{},"resultCode":"4001","resultMsg":"Unknown Error"}
+	 {"resultCode":"4001"
+	,"CALLING_NUM":"callingNum"
+	,"FILE_PATH":"filePath"
+	,"resultMsg":"Unknown Error"
+	,"updateList":[]}
 
 ### 4. 기존정보 재다운로드
 	path : json/ringcheckout
@@ -132,12 +148,29 @@ Welcome to the ringcatcher wiki!
 
 	응답메시지
 	* 정상등록: RES-D01
-	{"updateMap":{"01066663333":"\/home\/jinnon\/file_repo\/\/20160402\/01066663333_010444448888.jpg"}
-	,"resultCode":"0001","resultMsg":"Sucess"}
+	 {"resultCode":"0001"
+	,"CALLING_NUM":"callingNum"
+	,"FILE_PATH":"filePath"
+	,"resultMsg":"Sucess"
+	,"updateList":["{"filePath":"/ringmedia/20160413/01055557777_010444448888.jpg"
+	,"callingNum":"01055557777"}"]}
 	* 유저 등록정보 없음: RES-D02 
-	{"updateMap":{},"resultCode":"4003","resultMsg":"Invalid User Error"}
+	 {"resultCode":"4003"
+	,"CALLING_NUM":"callingNum"
+	,"FILE_PATH":"filePath"
+	,"resultMsg":"Invalid User Error"
+	,"updateList":[]}
 	* 음원 등록정보 없음: RES-D03 
-	{"updateMap":{},"resultCode":"1005","resultMsg":"No Ring Update"}
+	 {"resultCode":"1005"
+	,"CALLING_NUM":"callingNum"
+	,"FILE_PATH":"filePath"
+	,"resultMsg":"No Ring Update"
+	,"updateList":[]}
 	* 오류 발생: RES-D11   --> 재시도
-	{"updateMap":{},"resultCode":"4001","resultMsg":"Unknown Error"}
+	 {"resultCode":"4001"
+	,"CALLING_NUM":"callingNum"
+	,"FILE_PATH":"filePath"
+	,"resultMsg":"Unknown Error"
+	,"updateList":[]}
+
 	  
