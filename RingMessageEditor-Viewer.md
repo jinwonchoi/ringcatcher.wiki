@@ -11,7 +11,7 @@
 
 ### REQ-A01 작성한  메시지의 이미지파일을 하나씩 등록
 	한건씩만 등록.
-	path : json/imgUpload
+	path : json/uploadImage
 	  
 	등록 정보 
 	upfile: filename
@@ -19,7 +19,7 @@
 	{"userNum":"010444448888"
 	,"callingId":"asdfasdfo09asdfw23rfawefwaef"
 	,"callingNum":"01066663333"
-	,"imgFileName":"234.mp3"
+	,"imageFileName":"234.mp3"
 	} 
     내부적으로 파일명은 {callernum}_{rcv_num}_{random 자리}{.원래 확장자명}
 	이미 등록된 내용/파일이 있으면 overwrite됨
@@ -42,7 +42,7 @@
 	  ,"resultMsg":"Unknown Error"}
 
 ### REQ-B01 작성한  메시지(text+img_url)을 등록
-	path : json/msgRegister
+	path : json/registerMessage
 	  
 	등록 정보 
 	json:
