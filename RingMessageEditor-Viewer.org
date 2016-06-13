@@ -1,3 +1,4 @@
+...
 ## ringMessageEditor/Viewer
 ### 0. work flow 개요
 * 유저가 전화상대방 번호를 선택하여 보여주려는 메시지(텍스트 + 이미지 )를 작성하고 Server에 등록한다.
