@@ -19,6 +19,8 @@
 	{"userNum":"010444448888"
 	,"callingId":"asdfasdfo09asdfw23rfawefwaef"
 	,"callingNum":"01066663333"
+	,"callingName":"asdfasd"
+	,"locale":"ko_KR"
 	,"imageFileName":"234.mp3"
 	} 
     내부적으로 파일명은 {callernum}_{rcv_num}_{random 자리}{.원래 확장자명}
@@ -49,6 +51,8 @@
 	{"userNum":"010444448888"
 	,"callingId":"asdfasdfo09asdfw23rfawefwaef"
 	,"callingNum":"01066663333"
+	,"callingName":"asdfasd"
+	,"locale":"ko_KR"
 	,"jsonMessage":"....."
 	} 
 	
