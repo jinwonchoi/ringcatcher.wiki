@@ -9,6 +9,12 @@
 * 전화상대방이 앱등록하지 않았으면 미등록자라는 에러로 처리한다.(RES-B02, 정상등록이면 RES-B01)
 * 메시지등록이 완료되면 Server는 전화상대방에게 등록정보+jsonMessage를 통지한다.(via GCM)(NOT-B01)
 
+### 메시지포맷인 jsonMessage 실제 예:
+
+07-15 01:43:07.154 18409-20155/com.gencode.sampleapp D/com.gencode.ringcatcher.http.HttpIntentService: caller.registerMessage: jsonMessage={"message_to":"01055557777","ring_message":{"6:txt":"러추추렳ㅇㅊㅎㅊㅎㅇㅎㅇㅎㅊㅎ처","4:txt":"처춰렇추\nㅇㅎ러처퍼\nㅇㅎㅌ훛푸","1:img":"http:\/\/52.79.62.98:8080\/ringmedia\/20160715\/0244445555_01055557777_3yRNJS55.jpg;0.990000;0.990000","0:txt":"유우타터어ㅜ우우어","5:img":"http:\/\/52.79.62.98:8080\/ringmedia\/20160715\/0244445555_01055557777_Petv4GeK.jpg;0.990000;0.990000","3:img":"http:\/\/52.79.62.98:8080\/ringmedia\/20160715\/0244445555_01055557777_uUJliDOj.jpg;0.990000;0.990000","2:txt":"하핧ㅅㄷ소ㅡ파ㅓㅐㅗ새\nㅓㄹ러하ㅐㅅ러푸"},"message_from":"0244445555"}
+07-15 01:43:07.164 18409-20155/com.gencode.sampleapp I/System.out: Encoded value: eyJtZXNzYWdlX3RvIjoiMDEwNTU1NTc3NzciLCJyaW5nX21lc3NhZ2UiOnsiNjp0eHQiOiLrn6zstpTstpTroLPjhYfjhYrjhY7jhYrjhY7jhYfjhY7jhYfjhY7jhYrjhY7sspgiLCI0OnR4dCI6IuyymOy2sOugh+y2lFxu44WH44WO65+s7LKY7Y28XG7jhYfjhY7jhYztm5vtkbgiLCIxOmltZyI6Imh0dHA6XC9cLzUyLjc5LjYyLjk4OjgwODBcL3JpbmdtZWRpYVwvMjAxNjA3MTVcLzAyNDQ0NDU1NTVfMDEwNTU1NTc3NzdfM3lSTkpTNTUuanBnOzAuOTkwMDAwOzAuOTkwMDAwIiwiMDp0eHQiOiLsnKDsmrDtg4DthLDslrTjhZzsmrDsmrDslrQiLCI1OmltZyI6Imh0dHA6XC9cLzUyLjc5LjYyLjk4OjgwODBcL3JpbmdtZWRpYVwvMjAxNjA3MTVcLzAyNDQ0NDU1NTVfMDEwNTU1NTc3NzdfUGV0djRHZUsuanBnOzAuOTkwMDAwOzAuOTkwMDAwIiwiMzppbWciOiJodHRwOlwvXC81Mi43OS42Mi45ODo4MDgwXC9yaW5nbWVkaWFcLzIwMTYwNzE1XC8wMjQ0NDQ1NTU1XzAxMDU1NTU3Nzc3X3VVSmxpRE9qLmpwZzswLjk5MDAwMDswLjk5MDAwMCIsIjI6dHh0Ijoi7ZWY7ZWn44WF44S37IaM44Wh7YyM44WT44WQ44WX7IOIXG7jhZPjhLnrn6ztlZjjhZDjhYXrn6ztkbgifSwibWVzc2FnZV9mcm9tIjoiMDI0NDQ0NTU1NSJ9
+
+
 ### REQ-A01 작성한  메시지의 이미지파일을 하나씩 등록
 	한건씩만 등록.
 	path : json/uploadImage
